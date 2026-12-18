@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this software and the accompanying study when using these analyses."
+title: "Early-Design-Risk-Based-DSE"
+type: software
+authors:
+  - family-names: "Zaker Esteghamati"
+    given-names: "Mohsen"
+    affiliation: "Utah State University"
+abstract: "Python code and data for exploring trade-offs among seismic performance, cost and energy use for reinforced concrete and steel moment-resisting frames in early building design."
+keywords:
+  - earthquake engineering
+  - design space exploration
+  - Pareto efficiency
+  - life-cycle assessment
+  - seismic loss

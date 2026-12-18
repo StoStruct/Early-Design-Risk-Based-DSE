@@ -1,0 +1,14 @@
+design_space,levels,per_frame,RC_cost_pct,steel_cost_pct,RC_embodied_energy_pct,steel_embodied_energy_pct
+Restricted,3,11,60.93,61.71,59.83,58.51
+Restricted,5,21,72.16,71.93,71.02,68.11
+Restricted,9,41,77.45,78.68,76.27,74.23
+Restricted,17,81,79.23,83.58,78.05,78.65
+Restricted,33,161,81.77,86.58,80.53,81.56
+Restricted,52,256,82.26,87.07,81.00,82.24
+Restricted,65,321,82.69,87.16,81.42,82.23
+Restricted,129,641,83.06,87.69,81.78,82.71
+Full factorial,2,16,79.89,75.65,76.47,78.52
+Full factorial,3,81,92.75,88.07,92.36,89.54
+Full factorial,4,256,94.75,94.07,94.76,94.41
+Full factorial,5,625,97.91,96.44,97.42,95.85
+Full factorial,9,6561,99.88,99.47,99.83,99.64

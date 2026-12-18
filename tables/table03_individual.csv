@@ -1,0 +1,9 @@
+frame,parameter,reduction_pct,reduction_pct_per_100k_usd,reduction_pct_per_TJ
+RC,K,10.4,29.3,11.6
+RC,F_y,28.6,9.5,3.7
+RC,theta_p,13.9,9.2,3.6
+RC,theta_pc,11.4,16.3,12.8
+Steel,K,-0.2,-0.7,-0.4
+Steel,F_y,26.5,9.8,6.2
+Steel,theta_p,13.0,10.0,6.0
+Steel,theta_pc,12.8,21.3,54.7
